@@ -1,0 +1,8 @@
+{
+    "name": "AMit Verma",
+    "id": 101,
+    "address" :{
+        "street": 21102,
+        "zip": [101, 102]
+    }
+}
